@@ -1,4 +1,4 @@
-# Enterprise Network Design and Configuration Using EVE-NG
+# VIC Hotel Network Design and Configuration Using EVE-NG
 
 ## Project Overview
 
